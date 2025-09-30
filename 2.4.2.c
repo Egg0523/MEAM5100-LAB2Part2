@@ -1,13 +1,6 @@
 /* Name: IR Frequency Detection System
  * Author: Qihan Shan 
- * 
- * Detects IR signals at 25Hz and 662Hz frequencies and indicates with LEDs.
- * Uses Timer3 input capture for frequency measurement.
- * 
- * Pin Assignments:
- * - PC7: Phototransistor input (ICP3)
- * - PB5: Red LED (25Hz detection)
- * - PB6: Green LED (662Hz detection)
+
  */
 
 #include "MEAM_general.h"
